@@ -1,0 +1,101 @@
+{
+  "farmer": [
+    {
+      "id": "52bb8d9e-947f-49f2-9ace-482f4fd4ba50",
+      "timestamp": "2025-12-07T12:50:12.770836",
+      "location": "trichy",
+      "weather": {
+        "temperature": 27.02,
+        "rainfall": 7.5,
+        "humidity": 83.0
+      },
+      "soil": {
+        "ph": 6.8,
+        "organic_carbon": 1.5,
+        "clay": 25.0,
+        "sand": 40.0,
+        "silt": 35.0
+      },
+      "soil_type": "sandy",
+      "fertilizer": "NPK",
+      "crop_type": "rice",
+      "predictions": {
+        "linear_regression": 3146.3,
+        "decision_tree": 1590.18,
+        "random_forest": 2475.44
+      },
+      "best_model": "random_forest"
+    },
+    {
+      "id": "ae5c5d0d-b46b-4106-900c-1a4ab2ea2758",
+      "timestamp": "2025-12-08T08:04:32.525653",
+      "location": "trichy",
+      "weather": {
+        "temperature": 30.02,
+        "rainfall": 4.0,
+        "humidity": 70.0
+      },
+      "soil": {
+        "ph": 6.8,
+        "organic_carbon": 1.5,
+        "clay": 25.0,
+        "sand": 40.0,
+        "silt": 35.0
+      },
+      "soil_type": "sandy",
+      "fertilizer": "NPK",
+      "crop_type": "rice",
+      "predictions": {
+        "linear_regression": 3059.06,
+        "decision_tree": 1590.18,
+        "random_forest": 2167.71
+      },
+      "best_model": "random_forest",
+      "metrics": {
+        "linear_regression": {
+          "rmse": 1292.6731488852427,
+          "mae": 1090.0614417159577,
+          "r2": 0.13851909782374838
+        },
+        "decision_tree": {
+          "rmse": 1041.4509120717116,
+          "mae": 827.5521000000001,
+          "r2": 0.44082749602157245
+        },
+        "random_forest": {
+          "rmse": 771.2717321139768,
+          "mae": 603.4774390000002,
+          "r2": 0.6933217141308077
+        }
+      }
+    }
+  ],
+  "farmertn": [
+    {
+      "id": "658e9092-4e43-451d-9172-c02d67a7759a",
+      "timestamp": "2025-12-07T12:52:22.139077",
+      "location": "kochi",
+      "weather": {
+        "temperature": 26.65,
+        "rainfall": 10.0,
+        "humidity": 69.0
+      },
+      "soil": {
+        "ph": 6.8,
+        "organic_carbon": 1.5,
+        "clay": 25.0,
+        "sand": 40.0,
+        "silt": 35.0
+      },
+      "soil_type": "sandy",
+      "fertilizer": "NPK",
+      "crop_type": "rice",
+      "predictions": {
+        "linear_regression": 3076.63,
+        "decision_tree": 1590.18,
+        "random_forest": 2391.3
+      },
+      "best_model": "random_forest"
+    }
+  ]
+}

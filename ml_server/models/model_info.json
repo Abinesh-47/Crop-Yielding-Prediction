@@ -1,0 +1,35 @@
+{
+  "best_model": "random_forest",
+  "results": {
+    "linear_regression": {
+      "rmse": 1292.6731488852427,
+      "mae": 1090.0614417159577,
+      "r2": 0.13851909782374838
+    },
+    "decision_tree": {
+      "rmse": 1041.4509120717116,
+      "mae": 827.5521000000001,
+      "r2": 0.44082749602157245
+    },
+    "random_forest": {
+      "rmse": 771.2717321139768,
+      "mae": 603.4774390000002,
+      "r2": 0.6933217141308077
+    }
+  },
+  "numeric_features": [
+    "temperature",
+    "rainfall",
+    "humidity",
+    "soil_ph",
+    "soil_organic_carbon",
+    "clay_percentage",
+    "sand_percentage",
+    "silt_percentage"
+  ],
+  "categorical_features": [
+    "soil_type",
+    "fertilizer",
+    "crop_type"
+  ]
+}
